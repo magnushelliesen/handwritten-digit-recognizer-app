@@ -47,7 +47,6 @@ jobs:
             --image gcr.io/${GCP_PROJECT_ID}/${SERVICE_NAME}:${GITHUB_SHA} \
             --platform managed \
             --region ${REGION} \
-            --allow-unauthenticated \
             --concurrency=50 \
             --session-affinity \
             --max-instances=1
