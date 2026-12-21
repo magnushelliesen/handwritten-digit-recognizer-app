@@ -11,3 +11,4 @@ Upon PR into main, a [GitHub Action](https://github.com/magnushelliesen/handwrit
 
 ---
 The app uses the neural network-class: [https://github.com/magnushelliesen/neural-network](https://github.com/magnushelliesen/neural-network).
+The app infrastructure is managed in: [https://github.com/magnushelliesen/magnushelliesen-gcp-project-terraform](https://github.com/magnushelliesen/magnushelliesen-gcp-project-terraform).
