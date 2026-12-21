@@ -1,1 +1,4 @@
 neural-network-app-440619-e35407f6e90c.json
+gha-creds-*.json
+.git
+.venv
