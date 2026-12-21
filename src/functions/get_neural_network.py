@@ -21,7 +21,7 @@ def get_neural_network() -> Any:
     client = storage.Client()
 
     # Specify the bucket name
-    bucket_name = os.environ.get("MODEL_BUCKET", "neural-network-pre-trained")
+    bucket_name = os.environ["MODEL_BUCKET"]
     bucket = client.get_bucket(bucket_name)  # pyright: ignore
 
     # Get pickled neural network
