@@ -20,16 +20,16 @@ with st.container(width=400):
         with st.container(border=True):
             st.write("Such as 1, 2, ... (It doesn't know letters.)")
 
-            _, col, _ = st.columns([1, 6, 1])
+            _, col, _ = st.columns([25, 350, 25])
 
             # Accept drawing as user input
             with col:
                 drawing = st_canvas(
-                    stroke_width=30,
+                    stroke_width=35,
                     stroke_color="#000000",
                     background_color="#FFFFFF",
-                    width=300,
-                    height=300,
+                    width=350,
+                    height=350,
                     drawing_mode="freedraw",
                     key="canvas",
                     return_image_data=True,
