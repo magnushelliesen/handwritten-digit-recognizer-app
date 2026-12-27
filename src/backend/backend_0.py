@@ -32,9 +32,8 @@ def recognize_on_click(drawing: CanvasResult, nn: NeuralNetwork) -> None:
     )
 
     # Pad in x direction
-    height = drawing_array.shape[0]
-    width = drawing_array.shape[1]
-
+    height, width = drawing_array.shape
+    
     drawing_array = np.hstack(
         (
             np.full((height, int(width * 0.2)), 255),

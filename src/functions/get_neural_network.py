@@ -1,9 +1,6 @@
 import streamlit as st
 from google.cloud import storage  # pyright: ignore
 import pickle
-from pathlib import Path
-import os
-
 
 from typing import Any
 
@@ -11,18 +8,11 @@ from typing import Any
 # Function to run once and get neural net from pickle stored in bucket
 @st.cache_data(show_spinner=False)  # type: ignore
 def get_neural_network() -> Any:
-    # Set the path to your service account key file if running locally
-    if Path("neural-network-app-440619-e35407f6e90c.json").exists():
-        os.environ["GOOGLE_APPLICATION_CREDENTIALS"] = (
-            "neural-network-app-440619-e35407f6e90c.json"
-        )
-
     # Create a storage client
     client = storage.Client()
 
     # Specify the bucket name
-    bucket_name = os.environ["MODEL_BUCKET"]
-    bucket = client.get_bucket(bucket_name)  # pyright: ignore
+    bucket = client.get_bucket("pre-trained-neural-network")  # pyright: ignore
 
     # Get pickled neural network
     blob = bucket.blob("nn.pickle")  # pyright: ignore
