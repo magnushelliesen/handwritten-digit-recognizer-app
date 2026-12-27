@@ -687,7 +687,7 @@ wheels = [
 [[package]]
 name = "handwritten-digit-recognizer-app"
 version = "0.1.0"
-source = { editable = "." }
+source = { virtual = "." }
 dependencies = [
     { name = "google-cloud-storage" },
     { name = "matplotlib" },
