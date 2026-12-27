@@ -1,0 +1,40 @@
+[project]
+name = "handwritten-digit-recognizer-app"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "magnushelliesen", email = "magnus.helliesen@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "google-cloud-storage>=3.18.2",
+    "matplotlib>=3.9.0",
+    "matrixmapper",
+    "neuralnetwork",
+    "streamlit>=1.69.0",
+    "streamlit-drawable-canvas>=0.13.0",
+]
+
+[project.scripts]
+handwritten-digit-recognizer-app = "handwritten_digit_recognizer_app:main"
+
+[build-system]
+requires = ["uv_build>=0.13.10,<0.14.0"]
+build-backend = "uv_build"
+
+[tool.uv.workspace]
+members = [
+    "test-app",
+]
+
+[tool.uv.sources]
+matrixmapper = { git = "https://github.com/magnushelliesen/matrix-mapper.git" }
+neuralnetwork = { git = "https://github.com/magnushelliesen/neural-network.git" }
+
+[dependency-groups]
+dev = [
+    "black==26.3.1",
+    "mypy==1.18.2",
+    "pre-commit==4.3.0",
+]

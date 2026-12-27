@@ -52,5 +52,4 @@ jobs:
             --image "${IMAGE}:${GITHUB_SHA}" \
             --project "${GCP_PROJECT_ID}" \
             --region "${REGION}" \
-            --update-env-vars MODEL_BUCKET=pre-trained-neural-network \
             --quiet
