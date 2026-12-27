@@ -709,7 +709,7 @@ requires-dist = [
     { name = "google-cloud-storage", specifier = ">=3.18.2" },
     { name = "matplotlib", specifier = ">=3.9.0" },
     { name = "matrixmapper", git = "https://github.com/magnushelliesen/matrix-mapper.git" },
-    { name = "neural-network", git = "https://github.com/magnushelliesen/neural-network.git?rev=feat%2Fmigrate-to-uv" },
+    { name = "neural-network", git = "https://github.com/magnushelliesen/neural-network.git" },
     { name = "streamlit", specifier = ">=1.69.0" },
     { name = "streamlit-drawable-canvas", specifier = ">=0.13.0" },
 ]
@@ -1096,7 +1096,7 @@ wheels = [
 [[package]]
 name = "neural-network"
 version = "0.1.0"
-source = { git = "https://github.com/magnushelliesen/neural-network.git?rev=feat%2Fmigrate-to-uv#d2541a377eb9a2f7b1440e335d2e8f493182407d" }
+source = { git = "https://github.com/magnushelliesen/neural-network.git#1d4d7440aab1a9cb74697f61ac34679be3529476" }
 dependencies = [
     { name = "matplotlib" },
     { name = "numpy" },
