@@ -11,7 +11,7 @@ dependencies = [
     "google-cloud-storage>=3.18.2",
     "matplotlib>=3.9.0",
     "matrixmapper",
-    "neuralnetwork",
+    "neural_network",
     "streamlit>=1.69.0",
     "streamlit-drawable-canvas>=0.13.0",
 ]
@@ -23,7 +23,7 @@ members = [
 
 [tool.uv.sources]
 matrixmapper = { git = "https://github.com/magnushelliesen/matrix-mapper.git" }
-neuralnetwork = { git = "https://github.com/magnushelliesen/neural-network.git" }
+neural_network = { git = "https://github.com/magnushelliesen/neural-network.git" }
 
 [dependency-groups]
 dev = [
